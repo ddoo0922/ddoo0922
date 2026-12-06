@@ -7,7 +7,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 
 ## 대표 프로젝트
 
-### 01. [PolyTwin](https://github.com/onlyho12-sketch/PolyTwin)
+### 01. [PolyTwin](https://github.com/ddoo0922/PolyTwin)
 **자동차 폴리싱 숙련 기술을 기록하고 재현하는 디지털 트윈**
 
 🏆 **K-Digital Training 해커톤 최우수상 · 고용노동부 장관상**
@@ -17,7 +17,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 
 `Isaac Sim` `Python` `Behavior Cloning` `PPO` `Digital Twin`
 
-[저장소](https://github.com/onlyho12-sketch/PolyTwin) · [시연 영상](https://github.com/onlyho12-sketch/PolyTwin/releases/download/demo/polytwin.mp4)
+[저장소](https://github.com/ddoo0922/PolyTwin) · [시연 영상](https://github.com/onlyho12-sketch/PolyTwin/releases/download/demo/polytwin.mp4)
 
 ---
 
@@ -35,7 +35,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 
 ---
 
-### 03. [AMR Wargame · SOCAMACA](https://github.com/onlyho12-sketch/SOCAMACA)
+### 03. [AMR Wargame · SOCAMACA](https://github.com/ddoo0922/SOCAMACA)
 **자율주행·비전 인식·사용자 관제를 통합한 AMR 워게임 시스템**
 
 - TurtleBot4 기반 자율주행과 YOLO 비전 인식을 ROS 2 파이프라인으로 연결합니다.
@@ -43,7 +43,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 
 `ROS 2` `TurtleBot4` `SLAM` `Nav2` `YOLO` `React` `FastAPI`
 
-[저장소](https://github.com/onlyho12-sketch/SOCAMACA) · [시연 영상](https://github.com/onlyho12-sketch/SOCAMACA/releases/download/demo/socamaca.mp4)
+[저장소](https://github.com/ddoo0922/SOCAMACA) · [시연 영상](https://github.com/onlyho12-sketch/SOCAMACA/releases/download/demo/socamaca.mp4)
 
 ## 기술
 
