@@ -13,11 +13,11 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
 </p>
 
 **VR-SRA** · 보조로봇팔 사용자 실험 · KCGS 2025 제1저자  
-**PolyTwin** · Isaac Sim 연마 로봇 디지털 트윈 · [▶ 전체 시연](https://github.com/onlyho12-sketch/PolyTwin/releases/download/demo/polytwin.mp4)
+**PolyTwin** · Isaac Sim 연마 로봇 디지털 트윈
 
 ### 🤖 Selected Projects
 
-**[PolyTwin](https://github.com/ddoo0922/PolyTwin)** · 연마 로봇 디지털 트윈 · [▶ 시연](https://github.com/onlyho12-sketch/PolyTwin/releases/download/demo/polytwin.mp4)  
+**[PolyTwin](https://github.com/ddoo0922/PolyTwin)** · 연마 로봇 디지털 트윈  
 팀장 · 아키텍처·시뮬레이션·학습 모델·데이터 시각화
 
 <details>
@@ -36,7 +36,7 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
 **[Focuspot](https://github.com/ddoo0922/Focuspot)** · 로봇용접 불량 예측·검사 우선순위 추천  
 약지도학습 모델·분석·검증 · 검사예산 30%에서 불량 50/79건 포착(외부 데이터 교차검증)
 
-**[AMR Wargame](https://github.com/ddoo0922/SOCAMACA)** · TurtleBot4 자율주행·관제 · [▶ 시연](https://github.com/onlyho12-sketch/SOCAMACA/releases/download/demo/socamaca.mp4)  
+**[AMR Wargame](https://github.com/ddoo0922/SOCAMACA)** · TurtleBot4 자율주행·관제  
 팀장 · 상태머신 관리 · SLAM·Nav2 관리
 
 PolyTwin과 AMR Wargame은 공동 작업 이력을 보존한 개인 포크입니다.
