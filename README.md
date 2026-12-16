@@ -1,9 +1,42 @@
 # 김두용 | Dooyoung Kim
 
-### AI · Simulation · Robotics
+### 사람 곁에서 함께 일할 로봇을 연구하고 만듭니다.
 
-사람과 로봇의 상호작용을 연구하고, 시뮬레이션과 실제 로봇을 연결하는 시스템을 만듭니다.  
-AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관제 인터페이스를 함께 다룹니다.
+`My_HRI = ["AI", "VR", "Robotics"]`
+
+AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구했습니다.  
+시뮬레이션과 실제 로봇을 연결하며, 사람이 로봇을 이해하고 활용하는 방법에 관심이 있습니다.
+
+## Education
+
+| 기간 | 학교·전공 | 학위 |
+| --- | --- | --- |
+| 2024.02–2026.02 | 한양대학교 대학원 컴퓨터소프트웨어학과 | 석사 |
+| 2017.03–2024.02 | 상명대학교 휴먼지능정보공학과 | 학사 |
+
+## Research & Training
+
+| 기간 | 소속·과정 | 주요 경험 |
+| --- | --- | --- |
+| 2023.11–2026.02 | 한양대학교 HCI Lab | HRI 연구 · VR 기반 보조로봇팔 실험 설계·구현·분석 · NAO 실물 협업 실험 환경 구축·진행 |
+| 2026.02–2026.08 | 두산로보틱스 ROKEY 부트캠프 | ROS 2 기반 자율주행·매니퓰레이터 프로젝트 · Doosan M0609 연동·경로계획 |
+
+## Awards
+
+| 수상 시기 | 대회 | 수상 |
+| --- | --- | --- |
+| 2026.11 | K-인공지능 제조데이터 분석 경진대회 · Focuspot | 최우수상 · POSTECH 총장상 |
+| 2026.09 | K-Digital Training 해커톤 · PolyTwin | 최우수상 · 고용노동부 장관상 |
+| 2022.10 | SMU COSSTHON | 바이오헬스 분야 우수상 |
+
+## Publications
+
+- **Impact of Motion Capabilities in Supernumerary Robot Arms**  
+  한국컴퓨터그래픽스학회 논문지(KCGS), 2025 · 제1저자
+- **Affective and Cognitive Feedback from a Robot for Human-attributed Failure Handling**  
+  ACM CHI, 2026 · 공동저자
+- **A Pilot Study on the Effect of Text-to-3D Object Generation on User Experience in VR Interior Design**  
+  한국컴퓨터그래픽스학회 논문지(KCGS), 2026 · 제1저자
 
 ## 대표 프로젝트
 
@@ -48,7 +81,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 
 [저장소](https://github.com/ddoo0922/SOCAMACA) · [시연 영상](https://github.com/onlyho12-sketch/SOCAMACA/releases/download/demo/socamaca.mp4)
 
-## 기술
+## Technical Skills
 
 | 분야 | 사용 기술 |
 | --- | --- |
@@ -69,3 +102,7 @@ AI 전공과 HCI·VR 연구를 바탕으로 로봇 제어, 학습, 검증, 관�
 </details>
 
 공동 프로젝트의 전체 기능과 개인 담당 범위를 구분해 적었습니다. PolyTwin과 AMR Wargame은 팀 원본의 이력을 유지한 개인 포크입니다.
+
+## Contact
+
+- Email: [rlaendyd0147@gmail.com](mailto:rlaendyd0147@gmail.com)
