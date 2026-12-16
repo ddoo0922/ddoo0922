@@ -7,13 +7,20 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
 
 ### 🎬 Research & Simulation
 
-<p>
-  <a href="assets/sra-vr-demo.gif"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/sra-vr-demo.gif"><img src="assets/sra-vr-poster.png" alt="VR-SRA 보조로봇팔 사용자 실험 시연" height="200"></picture></a>
-  <a href="https://github.com/ddoo0922/PolyTwin"><img src="assets/polytwin-simulation.png" alt="PolyTwin 자동차 차체 연마 디지털 트윈" height="200"></a>
-</p>
-
-**VR-SRA** · 보조로봇팔 사용자 실험 · KCGS 2025 제1저자  
-**PolyTwin** · Isaac Sim 연마 로봇 디지털 트윈
+<table>
+  <tr>
+    <td width="50%" height="225" align="center" valign="middle">
+      <a href="https://github.com/ddoo0922/VR-SRA"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/sra-vr-demo.gif"><img src="assets/sra-vr-poster.png" alt="VR-SRA 보조로봇팔 사용자 실험 시연" width="360"></picture></a>
+    </td>
+    <td width="50%" height="225" align="center" valign="middle">
+      <a href="https://github.com/ddoo0922/PolyTwin"><img src="assets/polytwin-simulation.png" alt="PolyTwin 자동차 차체 연마 디지털 트윈" width="360"></a>
+    </td>
+  </tr>
+  <tr>
+    <td align="center"><strong><a href="https://github.com/ddoo0922/VR-SRA">VR-SRA</a></strong><br>보조로봇팔 사용자 실험<br>KCGS 2025 · 제1저자</td>
+    <td align="center"><strong><a href="https://github.com/ddoo0922/PolyTwin">PolyTwin</a></strong><br>Isaac Sim 연마 로봇 디지털 트윈<br>KDT 해커톤 · 최우수상</td>
+  </tr>
+</table>
 
 ### 🤖 Selected Projects
 
