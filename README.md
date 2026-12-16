@@ -17,12 +17,10 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
 
 ### 🛠 Skills
 
-- **Languages** · Python · C#
-- **Robotics** · ROS 2 · Nav2 · cuMotion
-- **Simulation & XR** · Isaac Sim · Unity
-- **AI & Data** · PyTorch · scikit-learn · OpenCV · YOLO
-- **Web** · FastAPI · React · Kotlin
-- **Tools** · Linux · Git
+**Code & Tools** ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![C#](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black) ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)  
+**Robotics & Simulation** ![ROS 2](https://img.shields.io/badge/ROS_2-22314E?style=for-the-badge&logo=ros&logoColor=white) ![Nav2](https://img.shields.io/badge/Nav2-405C79?style=for-the-badge&logo=ros&logoColor=white) ![cuMotion](https://img.shields.io/badge/cuMotion-76B900?style=for-the-badge&logo=nvidia&logoColor=black) ![Isaac Sim](https://img.shields.io/badge/Isaac_Sim-76B900?style=for-the-badge&logo=nvidia&logoColor=black) ![Unity](https://img.shields.io/badge/Unity-222222?style=for-the-badge&logo=unity&logoColor=white)  
+**AI & Data** ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLO](https://img.shields.io/badge/YOLO-111F68?style=for-the-badge&logo=yolo&logoColor=white)  
+**Web** ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
 ### 🏆 Awards
 
