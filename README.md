@@ -13,7 +13,7 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
       <a href="https://github.com/ddoo0922/VR-SRA"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/sra-vr-demo.gif"><img src="assets/sra-vr-poster.png" alt="VR-SRA 보조로봇팔 사용자 실험 시연" width="360"></picture></a>
     </td>
     <td width="50%" height="225" align="center" valign="middle">
-      <a href="https://github.com/ddoo0922/PolyTwin"><img src="assets/polytwin-simulation.png" alt="PolyTwin 자동차 차체 연마 디지털 트윈" width="360"></a>
+      <a href="https://github.com/ddoo0922/PolyTwin"><picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/polytwin-simulation.gif"><img src="assets/polytwin-simulation.png" alt="PolyTwin 자동차 차체 연마 디지털 트윈" width="360"></picture></a>
     </td>
   </tr>
   <tr>
@@ -32,11 +32,11 @@ AI를 전공하고 HCI·VR 환경에서 인간–로봇 상호작용을 연구�
 
 **디지털 트윈 작업환경**
 
-<img src="assets/polytwin-robot-scene.png" alt="PolyTwin 로봇 작업환경" width="640">
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/polytwin-robot-scene.gif"><img src="assets/polytwin-robot-scene.png" alt="PolyTwin 로봇 작업환경" width="480"></picture>
 
 **동작 추적 시연**
 
-<img src="assets/polytwin-motion-tracking.png" alt="공구 동작 추적 시연" width="640">
+<picture><source media="(prefers-reduced-motion: no-preference)" srcset="assets/polytwin-motion-tracking.gif"><img src="assets/polytwin-motion-tracking.png" alt="공구 동작 추적 시연" width="480"></picture>
 
 </details>
 
